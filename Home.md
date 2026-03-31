@@ -1,1 +1,3 @@
-Welcome to the ephemaral wiki!
+Find docs, articles and extended materials about ephemaral and how to work with it.
+
+- [Ephemaral: A Hard Filter for LLM-generated code](https://github.com/andremiguelc/ephemaral/wiki/Ephemaral:-A-Hard-Filter-for-LLM%E2%80%90Generated-Code)
