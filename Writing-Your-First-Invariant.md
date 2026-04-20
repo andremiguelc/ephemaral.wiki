@@ -37,7 +37,7 @@ Reading the syntax: `invariant <name>:` on one line, the condition on the next. 
 
 The first two rules are non-negativity. The third is more interesting — it's a *relationship* between two fields on the same record. Fees can exist, but they can never eat the entire payment. That kind of relational constraint is where the contract earns its keep; it's not the sort of thing a type system or a Zod schema can express.
 
-The grammar is narrow. If you've seen a spreadsheet formula, you've seen most of it: comparisons, `and`/`or`, arithmetic, `sum` and `each` for collections. The full reference lives in [dsl/LANGUAGE.md](../ephemaral/dsl/LANGUAGE.md). For a first invariant, three rules in ten lines is plenty.
+The grammar is narrow. If you've seen a spreadsheet formula, you've seen most of it: comparisons, `and`/`or`, arithmetic, `sum` and `each` for collections. For a first invariant, three rules in ten lines is plenty.
 
 > **A note on drafting.** The syntax is small enough to hand-write, but a language model makes a great first-pass translator. Give it a sentence or two of business-speak — *"fees can't go negative, and they can't exceed the payment"* — and ask for `.aral` syntax. Then review by eye; with three rules, you can see the whole file at once.
 
